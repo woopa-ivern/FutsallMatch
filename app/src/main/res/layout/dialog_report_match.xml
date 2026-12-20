@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih jenis pelanggaran yang ditemukan pada pertandingan atau ulasan ini:"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <RadioGroup
+        android:id="@+id/rgReportType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/rbMatchFiktif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Pertandingan Fiktif (Tidak Pernah Terjadi)"
+            android:textSize="13sp" />
+
+        <RadioButton
+            android:id="@+id/rbSkorPalsu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Skor Tidak Sesuai / Palsu"
+            android:textSize="13sp" />
+
+        <RadioButton
+            android:id="@+id/rbReviewKasar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ulasan Kasar / Fitnah"
+            android:textSize="13sp" />
+
+        <RadioButton
+            android:id="@+id/rbSpam"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Spam / Penyalahgunaan"
+            android:textSize="13sp" />
+    </RadioGroup>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilReportReason"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Jelaskan kronologi / alasan laporan (min. 10 karakter)">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etReportReason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <ProgressBar
+        android:id="@+id/progressSubmitReport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:indeterminateTint="@color/primary_green"
+        android:visibility="gone" />
+
+</LinearLayout>

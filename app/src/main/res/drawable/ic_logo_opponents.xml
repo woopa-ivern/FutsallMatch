@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="52dp"
+    android:viewportWidth="120"
+    android:viewportHeight="56">
+
+    <!-- Bentuk tim kiri (putih) menghadap ke kanan -->
+    <path
+        android:fillColor="@color/text_white"
+        android:pathData="M8,8 L26,8 L38,28 L26,48 L8,48 L20,28 Z" />
+
+    <!-- Bentuk tim kanan (emas) menghadap ke kiri sebagai simbol lawan tanding -->
+    <path
+        android:fillColor="@color/accent_gold"
+        android:pathData="M112,8 L94,8 L82,28 L94,48 L112,48 L100,28 Z" />
+</vector>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="190dp"
+    android:viewportWidth="360"
+    android:viewportHeight="190">
+
+    <!-- Latar hijau lapangan dengan lengkungan gelombang di bagian bawah -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M0,0 L360,0 L360,152 Q270,192 180,165 Q90,138 0,172 Z" />
+
+    <!-- Aksen gelombang tipis transparan -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M0,128 Q100,98 200,130 Q290,158 360,122 L360,152 Q270,192 180,165 Q90,138 0,172 Z" />
+
+    <!-- Garis tengah lapangan (dekoratif) -->
+    <path
+        android:strokeColor="#22FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M265,0 L265,170" />
+
+    <!-- Lingkaran tengah lapangan (dekoratif) -->
+    <path
+        android:strokeColor="#22FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M265,42 A38,38 0 1,0 265,118 A38,38 0 1,0 265,42 Z" />
+
+    <!-- Titik tengah lapangan -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M265,76 A4,4 0 1,0 265,84 A4,4 0 1,0 265,76 Z" />
+</vector>

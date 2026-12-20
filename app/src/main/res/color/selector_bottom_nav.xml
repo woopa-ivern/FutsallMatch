@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna ikon & label saat tab aktif -->
+    <item android:color="@color/primary_green" android:state_checked="true" />
+    <!-- Warna ikon & label saat tab tidak aktif -->
+    <item android:color="@color/text_secondary" />
+</selector>

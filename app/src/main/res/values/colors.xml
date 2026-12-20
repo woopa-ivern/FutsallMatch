@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama Tema Lapangan Futsal -->
+    <color name="primary_green">#09604D</color>
+    <color name="primary_green_dark">#114215</color>
+    <color name="primary_green_light">#2E7D32</color>
+    <color name="accent_gold">#FFCB20</color>
+
+    <!-- Warna Latar & Permukaan -->
+    <color name="bg_screen">#F5F7F6</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="divider_gray">#E0E6E3</color>
+
+    <!-- Warna Teks -->
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Warna Badge Level Skill -->
+    <color name="level_jago_bg">#FEE2E2</color>
+    <color name="level_jago_text">#B91C1C</color>
+    <color name="level_sedang_bg">#FEF3C7</color>
+    <color name="level_sedang_text">#B45309</color>
+    <color name="level_pemula_bg">#DCFCE7</color>
+    <color name="level_pemula_text">#15803D</color>
+
+    <!-- Warna Status -->
+    <color name="status_error">#D32F2F</color>
+    <color name="status_success">#2E7D32</color>
+    <color name="whatsapp_green">#25D366</color>
+</resources>

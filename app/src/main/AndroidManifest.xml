@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Izin akses internet untuk komunikasi REST API ke Supabase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="FutsalMatch"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FutsalMatch"
+        tools:targetApi="34">
+
+        <!-- Splash Screen sebagai layar pertama yang dibuka -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity induk penampung Bottom Navigation dan seluruh Fragment -->
+        <activity
+            android:name=".BaseActivity"
+            android:exported="false" />
+
+        <!-- Halaman Autentikasi -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Halaman Detail Tim -->
+        <activity
+            android:name=".ui.team.DetailTimActivity"
+            android:exported="false" />
+
+        <!-- Halaman Pertandingan & Review Terkunci -->
+        <activity
+            android:name=".ui.match.TambahMatchActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.match.DetailMatchActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.match.FormReviewActivity"
+            android:exported="false" />
+
+        <!-- Halaman Edit Profil & Anggota Tim -->
+        <activity
+            android:name=".ui.profile.EditTimActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

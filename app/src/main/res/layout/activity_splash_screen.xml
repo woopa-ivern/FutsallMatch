@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_green"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Elemen lapangan tebal di sisi kanan (memecah simetri) -->
+    <ImageView
+        android:id="@+id/ivPitchGraphic"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_splash_pitch_bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Blok identitas rata kiri di sepertiga bawah layar -->
+    <LinearLayout
+        android:id="@+id/layoutBrandBlock"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="28dp"
+        android:layout_marginBottom="72dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="start"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Logo: dua bentuk berhadapan dengan bola futsal di tengah (tanpa ring/glow) -->
+        <FrameLayout
+            android:id="@+id/layoutLogoMark"
+            android:layout_width="112dp"
+            android:layout_height="52dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <ImageView
+                android:id="@+id/ivLogoOpponents"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Simbol dua tim berhadapan"
+                android:src="@drawable/ic_logo_opponents" />
+
+            <!-- Bola yang akan menggelinding masuk dan berhenti di tengah logo -->
+            <ImageView
+                android:id="@+id/ivLogoBall"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:contentDescription="Bola futsal"
+                android:src="@drawable/ic_futsal_logo" />
+        </FrameLayout>
+
+        <!-- Baris 1 judul: FUTSAL (font hitam tebal bawaan sistem, miring & rapat) -->
+        <TextView
+            android:id="@+id/tvTitleFutsal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="sans-serif-black"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.03"
+            android:paddingEnd="8dp"
+            android:text="FUTSAL"
+            android:textColor="@color/text_white"
+            android:textSize="36sp"
+            android:textStyle="bold|italic" />
+
+        <!-- Baris 2 judul: MATCH (sengaja lebih besar sebagai elemen dominan) -->
+        <TextView
+            android:id="@+id/tvTitleMatch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-6dp"
+            android:fontFamily="sans-serif-black"
+            android:includeFontPadding="false"
+            android:letterSpacing="-0.04"
+            android:paddingEnd="10dp"
+            android:text="MATCH"
+            android:textColor="@color/text_white"
+            android:textSize="56sp"
+            android:textStyle="bold|italic" />
+
+        <!-- Tagline lokal singkat tanpa garis dekoratif -->
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="Lawan sepadan, main puas."
+            android:textColor="#D8EFE0"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
